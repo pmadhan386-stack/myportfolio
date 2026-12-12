@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathan | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">M<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <p class="small-heading">WELCOME TO MY CREATIVE SPACE</p>
+
+            <h1>Hello, I'm <span>Mathan</span></h1>
+
+            <h2>Computer Science Engineering Student</h2>
+
+            <p class="hero-description">
+                I love transforming ideas into meaningful digital experiences.
+                I enjoy learning new technologies, developing websites
+                and creating solutions through code.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore My Work ↗</a>
+                <a href="#contact" class="text-link">Let's Connect →</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-frame">
+                <img src="images/profile.png" alt="Mathan Profile">
+            </div>
+            <div class="image-caption">
+                <span>CREATIVE MIND</span>
+                <span>2026 — PRESENT</span>
+            </div>
+        </div>
+
+        <div class="hero-number">01 / PORTFOLIO</div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+        <div class="section-label">01 — ABOUT ME</div>
+
+        <div class="about-content">
+            <h2>Curious mind.<br>
+                Creative ideas.<br>
+                <span>Endless possibilities.</span>
+            </h2>
+
+            <div class="about-text">
+                <p>
+                    I am a third-year Computer Science Engineering student
+                    interested in web development and software technologies.
+                </p>
+
+                <p>
+                    I enjoy building practical projects, exploring new tools
+                    and improving my programming skills. My goal is to become
+                    a skilled full-stack developer and create useful
+                    technology solutions.
+                </p>
+
+                <a href="#contact" class="text-link">Know More About Me →</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+        <div class="section-label">02 — MY EXPERTISE</div>
+
+        <h2>Things I work <span>with.</span></h2>
+
+        <div class="skills-grid">
+            <div class="skill-item">
+                <span>01</span>
+                <h3>Java</h3>
+                <p>Programming Fundamentals</p>
+            </div>
+
+            <div class="skill-item">
+                <span>02</span>
+                <h3>Python</h3>
+                <p>Problem Solving</p>
+            </div>
+
+            <div class="skill-item">
+                <span>03</span>
+                <h3>HTML & CSS</h3>
+                <p>Web Design</p>
+            </div>
+
+            <div class="skill-item">
+                <span>04</span>
+                <h3>JavaScript</h3>
+                <p>Interactive Websites</p>
+            </div>
+
+            <div class="skill-item">
+                <span>05</span>
+                <h3>MySQL</h3>
+                <p>Database Management</p>
+            </div>
+
+            <div class="skill-item">
+                <span>06</span>
+                <h3>Node.js</h3>
+                <p>Backend Development</p>
+            </div>
+
+            <div class="skill-item">
+                <span>07</span>
+                <h3>Express.js</h3>
+                <p>Server-side Development</p>
+            </div>
+
+            <div class="skill-item">
+                <span>08</span>
+                <h3>Git & GitHub</h3>
+                <p>Version Control</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+
+        <div class="section-label">03 — SELECTED WORK</div>
+
+        <h2>Ideas turned into <span>reality.</span></h2>
+
+        <div class="project-list">
+
+            <article class="project-card">
+                <div class="project-number">01</div>
+
+                <div class="project-info">
+                    <p>WEB DEVELOPMENT</p>
+                    <h3>Analytical Live Website</h3>
+                    <p>
+                        An interactive analytical website designed to present
+                        information through visual reports and data insights.
+                    </p>
+                    <span>HTML · CSS · JavaScript · Node.js · MySQL</span>
+                </div>
+
+                <a href="#contact" class="project-link">↗</a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-number">02</div>
+
+                <div class="project-info">
+                    <p>HACKATHON PROJECT</p>
+                    <h3>Kabadiwala Connect</h3>
+                    <p>
+                        A digital platform connecting informal waste collectors
+                        with authorized recyclers to support organized
+                        e-waste recycling.
+                    </p>
+                    <span>Python · Flask · SQLite · HTML · CSS</span>
+                </div>
+
+                <a href="#contact" class="project-link">↗</a>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+        <div class="section-label">04 — GET IN TOUCH</div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h2>Have an idea?<br>
+                    Let's <span>talk.</span></h2>
+
+                <p>
+                    I'm always interested in learning, collaborating
+                    and exploring new opportunities.
+                </p>
+
+                <p class="contact-note">LET'S CREATE SOMETHING MEANINGFUL.</p>
+            </div>
+
+            <form id="contactForm">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                    placeholder="What is this about?">
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message"
+                    rows="5" placeholder="Write your message..."
+                    required></textarea>
+
+                <button type="submit" class="btn" id="sendBtn">
+    Send Message ↗
+</button>
+
+                <p id="formStatus"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h2>J<span>.</span></h2>
+        <p>Designed & Developed by Jothisri</p>
+        <p>© 2026 All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
